@@ -3,8 +3,8 @@ package meldexun.entityculling.util.raytracing;
 import java.util.function.BooleanSupplier;
 import java.util.function.IntPredicate;
 
-import it.unimi.dsi.fastutil.HashCommon;
-import it.unimi.dsi.fastutil.ints.Int2BooleanOpenHashMap;
+import repack.fastutil.HashCommon;
+import repack.fastutil.ints.Int2BooleanOpenHashMap;
 
 @SuppressWarnings("serial")
 class Int2BoolMap extends Int2BooleanOpenHashMap {

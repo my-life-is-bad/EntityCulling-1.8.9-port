@@ -2,7 +2,7 @@
 {
   "modid": "entityculling",
   "name": "EntityCulling",
-  "version": "6.5.0",
+  "version": "6.5.1",
   "mcversion": "1.8.9",
   "url": "https://github.com/Meldexun/EntityCulling",
   "authorList": ["Meldexun"],
